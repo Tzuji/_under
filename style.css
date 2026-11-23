@@ -7,7 +7,7 @@ html{
     font-family: "ＭＳ Ｐ明朝",serif;
     color: white;
     width: auto;
-    cursor: url("cursor.png") 0 0, auto;
+    cursor: url("imag/cursor.png") 0 0, auto;
     scrollbar-width: none;
     -ms-overflow-style: none;
 }
@@ -57,6 +57,10 @@ a{
         color: black;
         background: white;
     }
+}
+
+#side-content{
+    padding: 1em;
 }
 
 .flex{
