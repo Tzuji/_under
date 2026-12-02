@@ -14,26 +14,33 @@ html{
 html::-webkit-scrollbar, body::-webkit-scrollbar {
     display: none;
 }
+body{
+    margin: 0;
+}
 
 header, footer{
+    width: 100vw;
     position: fixed;
     z-index: 100;
-    margin: 1em;
+    padding: 0.5em;
 }
 header{
     top: 0;
+    left: 10%;
 }
 footer{
     bottom: 0;
+    left: 10%;
 }
 main{
-    margin: auto;
-    max-width: 1080px;
+    padding-top: 1em;
     min-width: 320px;
+    max-width: 80vw;
     z-index: 99;
 
     position: relative;
     top: 4em;
+    left: 10%;
 }
 
 a{
@@ -59,8 +66,27 @@ a{
     }
 }
 
+nav a{
+    display: block;
+}
+
+#app{
+    height: 100vh;
+    overflow-y: visible;
+}
+
 #side-content{
     padding: 1em;
+    flex: 1;
+}
+
+#main-content{
+    height: 90vh;
+    overflow-y: auto;
+    flex: 6;
+
+    position: relative;
+    left: 5%;
 }
 
 .flex{
@@ -85,4 +111,9 @@ a{
     transform: translateY(-60px) scale(0);
     background: blue;
     }
+}
+
+#menu [data-page]:hover {
+    position: relative;
+    top: 2px;
 }

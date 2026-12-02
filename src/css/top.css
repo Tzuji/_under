@@ -1,0 +1,87 @@
+#Top-display{
+    width: 70%;
+    margin: auto;
+}
+
+#site-history-log{
+    background: none;
+    font-size: 12px;
+    overflow-y: scroll;
+    width: 300px;
+    height: 100px;
+}
+
+.top-container, .top-bg-container {
+    position: relative;
+}
+.top-container{
+    background: rgba(0, 0, 0, 0.338);
+    box-shadow: black 5px 5px  10px 5px;
+    padding: 1em;
+}
+.top-bg-container {
+    z-index: -99;
+    top: -13em;
+}
+
+.top-container:nth-child(1){
+    left: -5%;
+}
+.top-container:nth-child(2){
+    top: 0em;
+    left: 5%;
+}
+.top-container:nth-child(3){
+    top: 10em;
+}
+
+.top-bg-imag, .top-bg-fish {
+    position: absolute;
+}
+.top-bg-imag:nth-child(1) {
+    top: -10em;
+    left: -20%;
+}
+.top-bg-imag:nth-child(2) {
+    top: -4em;
+    left: 15%;
+}
+.top-bg-imag:nth-child(3) {
+    top: 20em;
+    left: 20%;
+}
+.top-bg-imag:nth-child(4) {
+    top: 8em;
+    left: 30%;
+}
+
+.top-bg-fish {
+    color: blue;
+    font-weight: bold;
+    z-index: 20;
+}
+.top-bg-fish:nth-child(1){
+    top: 20em;
+    left: -20%;
+}
+.top-bg-fish:nth-child(2){
+    top: 18em;
+    left: 0%;
+}
+.top-bg-fish:nth-child(3){
+    top: 10em;
+    left: -10%;
+}
+.top-bg-fish:nth-child(4){
+    top: -5em;
+    left: 40%;
+}
+.top-bg-fish:nth-child(5){
+    top: 0em;
+    left: 60%;
+}
+.top-bg-fish:nth-child(6){
+    top: 5em;
+    left: 40%;
+}
+

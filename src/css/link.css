@@ -1,0 +1,15 @@
+#copy-url{
+    font-size: 16px;
+    margin: 0.5em;
+    font-style: italic;
+}
+
+#siteURL:hover{
+    position: relative;
+    top: -2px;
+}
+
+.banner-size{
+    margin: 0;
+    font-size: 10px;
+}
