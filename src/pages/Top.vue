@@ -46,20 +46,22 @@
             <div class="top-bg-container">
                 <div class="top-bg-fish">&lt;•)))))&gt;&lt;</div>
                 <div class="top-bg-fish">&lt;•)))))&gt;&lt;</div>
-                <div class="top-bg-fish">&gt;(((((•&lt;</div>
+                <div class="top-bg-fish">&gt;(((((•&gt;</div>
                 <div class="top-bg-fish">&lt;•)))))&gt;&lt;</div>
                 <div class="top-bg-fish">&lt;•)))))&gt;&lt;</div>
-                <div class="top-bg-fish">&gt;(((((•&lt;</div>
+                <div class="top-bg-fish">&gt;(((((•&gt;</div>
+                <div class="top-bg-fish">&lt;•)))))&gt;&lt;</div>
+                <div class="top-bg-fish">&gt;(((((•&gt;</div>
             </div>
             <!-- displacementmap -->
             <svg style="position:absolute">
                 <filter id="disp1">
-                    <feImage href="../imag/free/displacement.png" result="noise" />
+                    <feImage href="/_under/imag/free/displacement.png" result="noise" />
                     <feDisplacementMap in="SourceGraphic" in2="noise" scale="-30" xChannelSelector="B"
                         yChannelSelector="G" />
                 </filter>
                 <filter id="disp2">
-                    <feImage href="../imag/free/mo1.png" result="noise" />
+                    <feImage href="/_under/imag/free/mo1.png" result="noise" />
                     <feDisplacementMap in="SourceGraphic" in2="noise" scale="100" xChannelSelector="G"
                         yChannelSelector="B" />
                 </filter>
@@ -76,3 +78,5 @@
         </div>
     </div>
 </template>
+
+<style src="../css/Top.css"></style>

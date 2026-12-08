@@ -1,0 +1,7 @@
+td, th{
+    border-bottom: 1px white solid;
+}
+
+th a{
+    padding: 0.5em;
+}

@@ -3,10 +3,13 @@
     margin: auto;
 }
 
-#site-history-log{
+#site-history-log {
+    position: relative;
+    z-index: 99;
+
     background: none;
     font-size: 12px;
-    overflow-y: scroll;
+    overflow-y: auto;
     width: 300px;
     height: 100px;
 }
@@ -15,44 +18,52 @@
     position: relative;
 }
 .top-container{
-    background: rgba(0, 0, 0, 0.338);
+    background: rgba(0, 0, 0, 0.5);
     box-shadow: black 5px 5px  10px 5px;
     padding: 1em;
 }
 .top-bg-container {
-    z-index: -99;
+    z-index: -1;
     top: -13em;
 }
 
 .top-container:nth-child(1){
     left: -5%;
+    top: 2em;
 }
 .top-container:nth-child(2){
-    top: 0em;
+    top: 4em;
     left: 5%;
 }
 .top-container:nth-child(3){
     top: 10em;
+    width: 300px;
 }
 
 .top-bg-imag, .top-bg-fish {
     position: absolute;
+    
 }
 .top-bg-imag:nth-child(1) {
     top: -10em;
     left: -20%;
+    filter: url(#disp1);
+
 }
 .top-bg-imag:nth-child(2) {
     top: -4em;
     left: 15%;
+    filter: url(#disp2);
 }
 .top-bg-imag:nth-child(3) {
     top: 20em;
     left: 20%;
+    filter: url(#disp1);
 }
 .top-bg-imag:nth-child(4) {
     top: 8em;
     left: 30%;
+    filter: url(#disp1);
 }
 
 .top-bg-fish {
@@ -78,10 +89,17 @@
 }
 .top-bg-fish:nth-child(5){
     top: 0em;
-    left: 60%;
+    right: 15%;
 }
 .top-bg-fish:nth-child(6){
     top: 5em;
-    left: 40%;
+    right: 40%;
 }
-
+.top-bg-fish:nth-child(7){
+    top: 27em;
+    right: 5%;
+}
+.top-bg-fish:nth-child(8){
+    top: 20em;
+    left: 70%;
+}

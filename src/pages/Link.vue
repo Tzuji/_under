@@ -42,3 +42,5 @@
         </a>
     </div>
 </template>
+
+<style src="../css/Link.css"></style>

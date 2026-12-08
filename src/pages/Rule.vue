@@ -66,3 +66,5 @@
         以上の規約については予告なく変更される場合があります。
     </div>
 </template>
+
+<style src="../css/Rule.css"></style>

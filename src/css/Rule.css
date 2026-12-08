@@ -1,0 +1,15 @@
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    width: 200%;
+    background: rgb(75, 75, 75);
+    border: groove 2px rgb(75, 75, 75);
+}
+
+::-webkit-scrollbar-thumb {
+  width: 200%;
+  background: gray;
+  border: outset 3px gray;
+}

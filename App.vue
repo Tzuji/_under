@@ -6,7 +6,7 @@
         <div id="cursor"></div>
         <div class="flex">
             <div id="side-content">
-                <h2>波残り<br>　　と<br>　ダム底</h2>
+                <h2>ダム底総合記録通信</h2>
                 <nav id="menu">
                     <router-link to="/">トップ</router-link>
                     <router-link to="/about">ここはどこ？</router-link>
